@@ -1,5 +1,44 @@
-@import "bootstrap/dist/css/bootstrap.min.css";
-
-body{
-    background: white;
+body {
+    background: green;
 }
+
+.number {
+    position: absolute;
+
+}
+
+.cartas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    background-color: white;
+    width: 300px;
+    height: 500px;
+    border-radius: 20px;
+    padding: 40px;
+    font-size: 180px;
+    /* &::before {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        font-size: 120px;
+    }
+    
+    &::after {
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        font-size: 120px;
+        transform: scaleX(-1);
+    }
+    &.diamante:before, &.diamante:after, { content : "\2660" ; color: red; }
+    &.corazon:before, &.corazon:after,{ ::content "\2660" ; color: red;}
+    &.bastos:before, &.bastos:after,{ ::content "\2660" ; }
+    &.trebol:before, &.trebol:after,{ ::content "\2660" ; } */
+}
+
+.icons {
+    font-size: 120px;
+}
+
