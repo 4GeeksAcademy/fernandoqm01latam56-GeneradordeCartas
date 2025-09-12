@@ -26,18 +26,22 @@ import "./style.css";
 
 window.onload = () => {
   let suit = ["♦", "♥", "♠", "♣"];
-  let numeros = ["A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"];
+  let numeros = ["A","2","3","4","5","6","7","8","9","10","J","Q","K"];
 
-  let randomNumero = numeros[Math.floor(Math.random() * numeros.length)]
-  let randomSuit = suit[Math.floor(Math.random() * suit.length)]
+  let randomNumero = numeros[Math.floor(Math.random() * numeros.length)];
+  let randomSuit = suit[Math.floor(Math.random() * suit.length)];
+  
 
   let numerosCarta = document.querySelector(".number")
-  let iconosCarta = document.querySelector("icons")
+  let iconosCarta = document.querySelector(".icons")
+  let iconosCarta2 = document.querySelector(".icons2")
 
   if (randomSuit == "♦" || randomSuit == "♥") {
     iconosCarta.style.color = "red"
+    iconosCarta2.style.color = "red"
 
   }
   numerosCarta.innerHTML = randomNumero
   iconosCarta.innerHTML = randomSuit
+  iconosCarta2.innerHTML = randomSuit
 };
